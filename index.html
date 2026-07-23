@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="초보자도 쉽게 완성하는 프렌치 토스트 레시피입니다. 완벽한 홈 브런치를 위한 필수 재료 준비부터 맛있게 굽는 방법까지 한 번에 알아보세요.">
+    <title>Perfect French Toast Recipe</title>
+    <style>
+        :root {
+            --primary-color: #d97706; /* 따뜻한 호박색/오렌지색 */
+            --bg-color: #fffbeb; /* 부드러운 크림색 */
+            --text-color: #333;
+            --box-bg: #ffffff;
+            --border-radius: 12px;
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 4rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            margin: 0 0 1rem 0;
+            font-size: 2.5rem;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            font-weight: normal;
+            opacity: 0.9;
+        }
+
+        .intro-text {
+            max-width: 800px;
+            margin: 2rem auto 0;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            backdrop-filter: blur(5px);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: -2rem auto 3rem;
+            padding: 0 1rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        .section {
+            background-color: var(--box-bg);
+            border-radius: var(--border-radius);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid #fef3c7;
+            padding-bottom: 0.8rem;
+            margin-top: 0;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .bilingual {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px dashed #eee;
+        }
+
+        .bilingual:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .kr { 
+            font-weight: 600; 
+            font-size: 1.1rem;
+            margin-bottom: 0.4rem; 
+        }
+
+        .en { 
+            color: #6b7280; 
+            font-size: 0.95em; 
+        }
+
+        ul, ol { 
+            padding-left: 0; 
+            list-style-position: inside;
+        }
+
+        li::marker {
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .tip-box {
+            background-color: #fef3c7;
+            border-left: 4px solid var(--primary-color);
+            padding: 1.5rem;
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+            margin-top: 2rem;
+        }
+
+        .tip-box h3 {
+            margin-top: 0;
+            color: #b45309;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #9ca3af;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>완벽한 프렌치 토스트</h1>
+        <div class="subtitle">Perfect French Toast Recipe</div>
+        
+        <div class="intro-text">
+            <p>겉은 바삭하고 속은 촉촉한 완벽한 프렌치 토스트를 만들어보세요! 누구나 집에서 쉽게 따라 할 수 있는 황금 레시피와 맛을 내는 꿀팁을 소개합니다. 달콤한 브런치로 평범한 아침을 특별하게 만들어보세요.</p>
+            <p style="font-style: italic; opacity: 0.8; font-size: 0.95em; margin-top: 1rem;">Discover how to make the perfect French toast—crispy on the outside and wonderfully soft on the inside! We share an easy-to-follow golden recipe and tips that anyone can try at home. Turn your ordinary morning into a special one with a sweet brunch.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Ingredients Section -->
+        <div class="section">
+            <h2>🛒 재료 준비 / Ingredients</h2>
+            <ul>
+                <li class="bilingual">
+                    <div class="kr">식빵 2장 (두꺼운 식빵 추천)</div>
+                    <div class="en">2 slices of bread (Thick-cut preferred)</div>
+                </li>
+                <li class="bilingual">
+                    <div class="kr">계란 2개</div>
+                    <div class="en">2 eggs</div>
+                </li>
+                <li class="bilingual">
+                    <div class="kr">우유 1/2 컵 (약 100ml)</div>
+                    <div class="en">1/2 cup of milk (Approx. 100ml)</div>
+                </li>
+                <li class="bilingual">
+                    <div class="kr">설탕 1 큰술</div>
+                    <div class="en">1 tablespoon of sugar</div>
+                </li>
+                <li class="bilingual">
+                    <div class="kr">소금 한 꼬집</div>
+                    <div class="en">A pinch of salt</div>
+                </li>
+                <li class="bilingual">
+                    <div class="kr">버터 1 큰술</div>
+                    <div class="en">1 tablespoon of butter</div>
+                </li>
+                <li class="bilingual">
+                    <div class="kr">시나몬 가루 (선택 사항)</div>
+                    <div class="en">Cinnamon powder (Optional)</div>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Instructions Section -->
+        <div class="section">
+            <h2>🍳 만드는 방법 / Instructions</h2>
+            <ol>
+                <li class="bilingual">
+                    <div class="kr">넓은 볼에 계란, 우유, 설탕, 소금(그리고 시나몬 가루)을 넣고 잘 섞어 계란물을 만듭니다.</div>
+                    <div class="en">In a wide bowl, whisk together the eggs, milk, sugar, salt (and cinnamon powder) to make the egg mixture.</div>
+                </li>
+                <li class="bilingual">
+                    <div class="kr">식빵을 계란물에 푹 담가 앞뒤로 충분히 적셔줍니다. (약 30초~1분)</div>
+                    <div class="en">Soak the bread slices in the egg mixture, making sure both sides are well coated. (About 30 seconds to 1 minute)</div>
+                </li>
+                <li class="bilingual">
+                    <div class="kr">중약불로 달군 팬에 버터를 녹입니다.</div>
+                    <div class="en">Melt the butter in a pan over medium-low heat.</div>
+                </li>
+                <li class="bilingual">
+                    <div class="kr">계란물을 머금은 식빵을 팬에 올리고, 노릇노릇해질 때까지 앞뒤로 천천히 구워줍니다.</div>
+                    <div class="en">Place the soaked bread in the pan and cook slowly on both sides until golden brown.</div>
+                </li>
+                <li class="bilingual">
+                    <div class="kr">접시에 담아 메이플 시럽, 슈가파우더, 신선한 과일 등을 곁들여 맛있게 즐깁니다!</div>
+                    <div class="en">Serve on a plate and enjoy with maple syrup, powdered sugar, or fresh fruits!</div>
+                </li>
+            </ol>
+
+            <div class="tip-box">
+                <h3>💡 꿀팁 / Pro Tip</h3>
+                <div class="kr">식빵을 전날 밤에 미리 실온에 꺼내두어 살짝 마르게 하면, 계란물을 더 잘 흡수해서 속이 훨씬 촉촉해집니다!</div>
+                <div class="en" style="margin-top: 0.5rem;">Leave the bread out at room temperature overnight to dry out slightly. It will absorb the egg mixture better, making the inside incredibly moist!</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Perfect French Toast Recipe. Built for GitHub Pages.</p>
+    </footer>
+</body>
+</html>
